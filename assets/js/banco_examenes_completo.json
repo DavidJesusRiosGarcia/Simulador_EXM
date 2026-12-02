@@ -1,0 +1,3279 @@
+{
+  "101": {
+    "id": "101",
+    "nombre": "Solution Fundamentals 101",
+    "version": "1.0.0",
+    "instrucciones": "In this course, you will discover how STEP can be used to address business problems through a hands on overview of the basic functionalities of the STEP Multidomain MDM platform.",
+    "datos_generales": {
+      "tiempo_minutos": 60,
+      "total_preguntas": 40,
+      "minimo_aprobar": 80,
+      "temas": [
+        "MDM System data structure",
+        "Capture Data",
+        "Mainting Data",
+        "Distribute Data",
+        "Customer Master Data Management",
+        "Workbench"
+      ]
+    },
+    "preguntas": [
+      {
+        "id": "101-p1",
+        "texto": "Which object super types are available in STEP?",
+        "tipo": "seleccion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Products"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Classifications"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Assets"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Workflows"
+          },
+          {
+            "id": "opt_e",
+            "texto": "Entities"
+          },
+          {
+            "id": "opt_f",
+            "texto": "Publications"
+          }
+        ],
+        "respuesta_correcta": [
+          "opt_a",
+          "opt_b",
+          "opt_c",
+          "opt_e",
+          "opt_f"
+        ],
+        "explicacion": "In Stibo's MDM Solution, we have 3 main Super Types: Primary Product Hierarchy (blue folders), Alternate Classifications Hierarchy (yellow folders), and Entities (white folders)."
+      },
+      {
+        "id": "101-p2",
+        "texto": "What is an Object Type?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "A specific object instance"
+          },
+          {
+            "id": "opt_b",
+            "texto": "A structure that defines characteristics and rules for objects"
+          },
+          {
+            "id": "opt_c",
+            "texto": "A workflow state"
+          },
+          {
+            "id": "opt_d",
+            "texto": "A reference relationship"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nObject Types and Hierarchies"
+      },
+      {
+        "id": "101-p1789405472267",
+        "texto": "What is the difference between an Object Type and an Instance?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "There is no difference"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Object Types are workflows and Instances are products"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Object Types define structure; Instances are actual created objects"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Object Types are only used for entities."
+          }
+        ],
+        "respuesta_correcta": "opt_c",
+        "explicacion": "Topic\nObject Types and Hierarchies"
+      },
+      {
+        "id": "101-p1789405522488",
+        "texto": "Where are Object Types created and maintained?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Product Tab"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Web UI Dashboard"
+          },
+          {
+            "id": "opt_c",
+            "texto": "System Setup in Workbench"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Approval Workspace"
+          }
+        ],
+        "respuesta_correcta": "opt_c",
+        "explicacion": "Topic\nObject Types and Hierarchies"
+      },
+      {
+        "id": "101-p1789405570484",
+        "texto": "What is the Primary Product Hierarchy (PPH)?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "A hierarchy used only for assets"
+          },
+          {
+            "id": "opt_b",
+            "texto": "An alternate classification structure"
+          },
+          {
+            "id": "opt_c",
+            "texto": "The main hierarchy where products are organized with parent-child relationships"
+          },
+          {
+            "id": "opt_d",
+            "texto": "A workflow hierarchy"
+          }
+        ],
+        "respuesta_correcta": "opt_c",
+        "explicacion": "Topic\nPrimary Product Hierarchy"
+      },
+      {
+        "id": "101-p1789405626810",
+        "texto": "What is a Classification?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "A workflow"
+          },
+          {
+            "id": "opt_b",
+            "texto": "An alternate hierarchy used to organize information differently from the PPH"
+          },
+          {
+            "id": "opt_c",
+            "texto": "A supplier portal"
+          },
+          {
+            "id": "opt_d",
+            "texto": "A publication section"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nAlternate Classification Hierarchy"
+      },
+      {
+        "id": "101-p1789405667316",
+        "texto": "Which color represents the Alternate Classification Hierarchy?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Blue"
+          },
+          {
+            "id": "opt_b",
+            "texto": "White"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Green"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Yellow"
+          }
+        ],
+        "respuesta_correcta": "opt_d",
+        "explicacion": "Topic\nAlternate Classification Hierarchy"
+      },
+      {
+        "id": "101-p1789405743878",
+        "texto": "What can be stored in Classifications?",
+        "tipo": "seleccion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Assets"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Import configurations"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Export configurations"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Alternate categorizations"
+          },
+          {
+            "id": "opt_e",
+            "texto": "Workflows states"
+          }
+        ],
+        "respuesta_correcta": [
+          "opt_a",
+          "opt_b",
+          "opt_c",
+          "opt_d"
+        ],
+        "explicacion": "Topic\nAlternate Classification Hierarchy"
+      },
+      {
+        "id": "101-p1789405850364",
+        "texto": "What is Attribute Inheritance?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "A workflow assignment"
+          },
+          {
+            "id": "opt_b",
+            "texto": "A way to copy users"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Specification attributes flowing from parent products to child products"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Export scheduling"
+          }
+        ],
+        "respuesta_correcta": "opt_c",
+        "explicacion": "Topic\nAttribute Inheritance"
+      },
+      {
+        "id": "101-p1789405895811",
+        "texto": "Can an inherited attribute value be overridden?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Yes"
+          },
+          {
+            "id": "opt_b",
+            "texto": "No"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Only in Approved Workspace"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Only for Description Attributes"
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": "Topic\nAttribute Inheritance"
+      },
+      {
+        "id": "101-p1789405993550",
+        "texto": "What is an Attribute?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "A hierarchy"
+          },
+          {
+            "id": "opt_b",
+            "texto": "A characteristic or detailed piece of information about an object"
+          },
+          {
+            "id": "opt_c",
+            "texto": "A workflow"
+          },
+          {
+            "id": "opt_d",
+            "texto": "A reference type"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nAttributes"
+      },
+      {
+        "id": "101-p1789406037400",
+        "texto": "What are the two attribute types available in STEP?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Product and Classification"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Internal and External"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Description and Specification"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Local and Global"
+          }
+        ],
+        "respuesta_correcta": "opt_c",
+        "explicacion": "Topic\nAttributes"
+      },
+      {
+        "id": "101-p1789406118352",
+        "texto": "Which statement describes Description Attributes?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Support inheritance"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Product-only attributes"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Hold object-specific information and do not support inheritance"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Used only for assets"
+          }
+        ],
+        "respuesta_correcta": "opt_c",
+        "explicacion": "Topic\nDescription Attributes"
+      },
+      {
+        "id": "101-p1789411780685",
+        "texto": "Which statement describes Specification Attributes?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Used on Products and support inheritance"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Only used for Entities"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Do not support inheritance"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Used only for Classifications"
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": "Topic\nSpecification Attributes"
+      },
+      {
+        "id": "101-p1789411830652",
+        "texto": "Which attribute type supports inheritance?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Description Attributes"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Specification Attributes"
+          },
+          {
+            "id": "opt_c",
+            "texto": "LOV Attributes"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Publication Attributes"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nSpecification Attributes"
+      },
+      {
+        "id": "101-p1789411879932",
+        "texto": "Which attribute type can be used on all STEP object types?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Description Attributes"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Specification Attributes"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Product Attributes"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Workflow Attributes"
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": "Topic\nDescription Attributes"
+      },
+      {
+        "id": "101-p1789411953979",
+        "texto": "Which are examples of Specification Attributes?",
+        "tipo": "seleccion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Color"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Weight"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Warranty"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Product Description"
+          },
+          {
+            "id": "opt_e",
+            "texto": "EAN Number"
+          }
+        ],
+        "respuesta_correcta": [
+          "opt_a",
+          "opt_b",
+          "opt_c",
+          "opt_d"
+        ],
+        "explicacion": "Topic\nSpecification Attributes"
+      },
+      {
+        "id": "101-p1789412276424",
+        "texto": "Which are examples of Description Attributes?",
+        "tipo": "seleccion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Keywords"
+          },
+          {
+            "id": "opt_b",
+            "texto": "EAN Number"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Manufacturing Code"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Object Name"
+          },
+          {
+            "id": "opt_e",
+            "texto": "Warranty"
+          }
+        ],
+        "respuesta_correcta": [
+          "opt_a",
+          "opt_b",
+          "opt_c",
+          "opt_d"
+        ],
+        "explicacion": "Topic\nDescription Attributes"
+      },
+      {
+        "id": "101-p1789412331419",
+        "texto": "What is a Dimension-Dependent Attribute?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "An attribute that changes according to language or country context"
+          },
+          {
+            "id": "opt_b",
+            "texto": "An attribute used only in workflows"
+          },
+          {
+            "id": "opt_c",
+            "texto": "An export setting"
+          },
+          {
+            "id": "opt_d",
+            "texto": "A reference type"
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": "Topic\nContexts"
+      },
+      {
+        "id": "101-p1789412386477",
+        "texto": "What is a Validation Base Type?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "A workflow rule"
+          },
+          {
+            "id": "opt_b",
+            "texto": "A hierarchy structure"
+          },
+          {
+            "id": "opt_c",
+            "texto": "A configuration that determines allowed data formats for attributes"
+          },
+          {
+            "id": "opt_d",
+            "texto": "An export profile"
+          }
+        ],
+        "respuesta_correcta": "opt_c",
+        "explicacion": "Topic\nValidation Base Types"
+      },
+      {
+        "id": "101-p1789413034005",
+        "texto": "Why are Validation Base Types important?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "They improve UI appearance"
+          },
+          {
+            "id": "opt_b",
+            "texto": "They ensure data quality"
+          },
+          {
+            "id": "opt_c",
+            "texto": "They control workflow ownership"
+          },
+          {
+            "id": "opt_d",
+            "texto": "They approve products"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nValidation Base Types"
+      },
+      {
+        "id": "101-p1789413142807",
+        "texto": "Which two dimensions are commonly configured in STEP?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Product and Asset"
+          },
+          {
+            "id": "opt_b",
+            "texto": "User and Role"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Language and Country"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Workflow and State"
+          }
+        ],
+        "respuesta_correcta": "opt_c",
+        "explicacion": "Topic\nDimensions and Contexts"
+      },
+      {
+        "id": "101-p1789413219087",
+        "texto": "What is a Context?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "A workflow stage"
+          },
+          {
+            "id": "opt_b",
+            "texto": "A combination of dimension points"
+          },
+          {
+            "id": "opt_c",
+            "texto": "An object type"
+          },
+          {
+            "id": "opt_d",
+            "texto": "A LOV"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nContexts"
+      },
+      {
+        "id": "101-p1789413263818",
+        "texto": "Which is an example of multilingual data?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Product available in multiple categories"
+          },
+          {
+            "id": "opt_b",
+            "texto": "A product description displayed in English and French depending on the context"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Multiple workflows assigned"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Exporting to different files"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nTranslations"
+      },
+      {
+        "id": "101-p1789413295144",
+        "texto": "Can images be configured differently according to Context?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Yes"
+          },
+          {
+            "id": "opt_b",
+            "texto": "No"
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": "Topic\nTranslations"
+      },
+      {
+        "id": "101-p1789413334694",
+        "texto": "What happens when a product is approved?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "It is deleted from Main Workspace"
+          },
+          {
+            "id": "opt_b",
+            "texto": "It moves to Approved Workspace"
+          },
+          {
+            "id": "opt_c",
+            "texto": "It becomes an Entity"
+          },
+          {
+            "id": "opt_d",
+            "texto": "It is exported automatically"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nApproval"
+      },
+      {
+        "id": "101-p1789413378097",
+        "texto": "What is the primary purpose of Approval?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "To create workflows"
+          },
+          {
+            "id": "opt_b",
+            "texto": "To create exports"
+          },
+          {
+            "id": "opt_c",
+            "texto": "To assign users"
+          },
+          {
+            "id": "opt_d",
+            "texto": "To make data available to downstream systems"
+          }
+        ],
+        "respuesta_correcta": "opt_d",
+        "explicacion": "Topic\nApproval"
+      },
+      {
+        "id": "101-p1789413419728",
+        "texto": "What is the Main Workspace?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Read-only workspace"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Export repository"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Workspace where data is maintained and edited"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Workflow area"
+          }
+        ],
+        "respuesta_correcta": "opt_c",
+        "explicacion": "Topic\nWorkspaces"
+      },
+      {
+        "id": "101-p1789413462387",
+        "texto": "Which statement best describes the Approved Workspace?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Stores approved data and is read-only"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Used only for imports"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Creates business rules"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Used to store LOVs"
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": "Topic\nWorkspaces"
+      },
+      {
+        "id": "101-p1789413493084",
+        "texto": "Can users modify data directly in the Approved Workspace?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Yes"
+          },
+          {
+            "id": "opt_b",
+            "texto": "No"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nWorkspaces"
+      },
+      {
+        "id": "101-p1789413542519",
+        "texto": "What happens to revisions when data is approved?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Revisions are deleted"
+          },
+          {
+            "id": "opt_b",
+            "texto": "A new revision is created"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Nothing happens"
+          },
+          {
+            "id": "opt_d",
+            "texto": "A workflow starts automatically"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nApproval"
+      },
+      {
+        "id": "101-p1789413591845",
+        "texto": "What is a Workflow?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "A hierarchy structure"
+          },
+          {
+            "id": "opt_b",
+            "texto": "A process controlling task progression through stages"
+          },
+          {
+            "id": "opt_c",
+            "texto": "An integration endpoint"
+          },
+          {
+            "id": "opt_d",
+            "texto": "A publication"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nWorkflow"
+      },
+      {
+        "id": "101-p1789413674328",
+        "texto": "What are the three fundamental components of a Workflow?",
+        "tipo": "seleccion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "State"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Transition"
+          },
+          {
+            "id": "opt_c",
+            "texto": "LOV"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Assignee"
+          },
+          {
+            "id": "opt_e",
+            "texto": "Context"
+          }
+        ],
+        "respuesta_correcta": [
+          "opt_a",
+          "opt_b",
+          "opt_d"
+        ],
+        "explicacion": "Topic\nWorkflow"
+      },
+      {
+        "id": "101-p1789421444103",
+        "texto": "What is a State in a Workflow?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "The user responsible"
+          },
+          {
+            "id": "opt_b",
+            "texto": "A stage where work is performed"
+          },
+          {
+            "id": "opt_c",
+            "texto": "A hierarchy level"
+          },
+          {
+            "id": "opt_d",
+            "texto": "A product category"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nWorkflow"
+      },
+      {
+        "id": "101-p1789421565320",
+        "texto": "What is a Transition?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "A movement of an object from one workflow state to another"
+          },
+          {
+            "id": "opt_b",
+            "texto": "A hierarchy level"
+          },
+          {
+            "id": "opt_c",
+            "texto": "A reference type"
+          },
+          {
+            "id": "opt_d",
+            "texto": "A validation rule"
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": "Topic\nWorkflow"
+      },
+      {
+        "id": "101-p1789421721859",
+        "texto": "What is an Assignee in a Workflow?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "The system administrator"
+          },
+          {
+            "id": "opt_b",
+            "texto": "The object being processed"
+          },
+          {
+            "id": "opt_c",
+            "texto": "The user or group responsible for completing a task"
+          },
+          {
+            "id": "opt_d",
+            "texto": "The workflow state"
+          }
+        ],
+        "respuesta_correcta": "opt_c",
+        "explicacion": "Topic\nWorkflow"
+      },
+      {
+        "id": "101-p1789421831515",
+        "texto": "Where can Workflows be created?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Web UI only"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Workbench only"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Approval Workspace"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Product Tab"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nWorkflow"
+      },
+      {
+        "id": "101-p1789421899637",
+        "texto": "Can users access workflows from the Web UI?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Yes"
+          },
+          {
+            "id": "opt_b",
+            "texto": "No"
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": "Topic\nWorkflow"
+      },
+      {
+        "id": "101-p1789422090152",
+        "texto": "What is the purpose of an Import Configuration File?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "To create workflows"
+          },
+          {
+            "id": "opt_b",
+            "texto": "To predefine import mappings, transformations and settings"
+          },
+          {
+            "id": "opt_c",
+            "texto": "To schedule exports"
+          },
+          {
+            "id": "opt_d",
+            "texto": "To create users"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nImports"
+      },
+      {
+        "id": "101-p1789422200451",
+        "texto": "After executing an import, where should you verify the process status?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Product Tab"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Workflow Dashboard"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Background Process"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Approved Workspace"
+          }
+        ],
+        "respuesta_correcta": "opt_c",
+        "explicacion": "Topic\nImports"
+      },
+      {
+        "id": "101-p1789422285765",
+        "texto": "Where are import and export errors displayed?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Main Workspace"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Product Tab"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Background Process"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Workflow State"
+          }
+        ],
+        "respuesta_correcta": "opt_c",
+        "explicacion": "Topic\nImports and Exports"
+      },
+      {
+        "id": "101-p1789422649246",
+        "texto": "What is the purpose of an Inbound Integration Endpoint (IIEP)?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Export data to external systems"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Import data from external systems into STEP"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Execute workflows"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Create references"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nIntegration Endpoints"
+      },
+      {
+        "id": "101-p1789422843396",
+        "texto": "Can an Inbound Integration Endpoint schedule imports?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Yes"
+          },
+          {
+            "id": "opt_b",
+            "texto": "No"
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": "Topic\nIntegration Endpoints"
+      },
+      {
+        "id": "101-p1789422968305",
+        "texto": "What is the purpose of an Outbound Integration Endpoint (OIEP)?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Import data into STEP"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Manage workflows"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Export data to external systems"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Create object types"
+          }
+        ],
+        "respuesta_correcta": "opt_c",
+        "explicacion": "Topic\nIntegration Endpoints"
+      },
+      {
+        "id": "101-p1789423112145",
+        "texto": "Can an Outbound Integration Endpoint schedule exports?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Yes"
+          },
+          {
+            "id": "opt_b",
+            "texto": "No"
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": "Topic\nIntegration Endpoints"
+      },
+      {
+        "id": "101-p1789423197266",
+        "texto": "What is the native XML format used by STEP?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "SOAP XML"
+          },
+          {
+            "id": "opt_b",
+            "texto": "STEPXML"
+          },
+          {
+            "id": "opt_c",
+            "texto": "MDMXML"
+          },
+          {
+            "id": "opt_d",
+            "texto": "ProductXML"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nIntegration"
+      },
+      {
+        "id": "101-p1789423299417",
+        "texto": "Which export methods are available in Web UI?",
+        "tipo": "seleccion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Export With Configuration"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Export Current View"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Map the Export Yourself"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Export Wizard Plus"
+          }
+        ],
+        "respuesta_correcta": [
+          "opt_a",
+          "opt_b",
+          "opt_c"
+        ],
+        "explicacion": "Topic\nExports"
+      },
+      {
+        "id": "101-p1789423390408",
+        "texto": "What can be configured using Export Manager?",
+        "tipo": "seleccion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Objects to export"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Data to include"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Output format"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Scheduled exports"
+          },
+          {
+            "id": "opt_e",
+            "texto": "Workflow Assignee"
+          }
+        ],
+        "respuesta_correcta": [
+          "opt_a",
+          "opt_b",
+          "opt_c",
+          "opt_d"
+        ],
+        "explicacion": "Topic\nExport Manager"
+      },
+      {
+        "id": "101-p1789423478545",
+        "texto": "What is a Business Rule?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "A hierarchy structure"
+          },
+          {
+            "id": "opt_b",
+            "texto": "A configurable rule used to validate or manipulate data"
+          },
+          {
+            "id": "opt_c",
+            "texto": "An export file"
+          },
+          {
+            "id": "opt_d",
+            "texto": "A workflow state"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nBusiness Rules"
+      },
+      {
+        "id": "101-p1789423579809",
+        "texto": "Where can Business Rules be used?",
+        "tipo": "seleccion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Workflow States"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Workflow Transitions"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Imports"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Exports"
+          },
+          {
+            "id": "opt_e",
+            "texto": "Integrations"
+          }
+        ],
+        "respuesta_correcta": [
+          "opt_a",
+          "opt_b",
+          "opt_c",
+          "opt_d",
+          "opt_e"
+        ],
+        "explicacion": "Topic\nBusiness Rules"
+      },
+      {
+        "id": "101-p1789423634395",
+        "texto": "What does a Condition Business Rule return?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Attribute Values"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Approved Records"
+          },
+          {
+            "id": "opt_c",
+            "texto": "True or False"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Workflow States"
+          }
+        ],
+        "respuesta_correcta": "opt_c",
+        "explicacion": "Topic\nBusiness Rules"
+      },
+      {
+        "id": "101-p1789423663729",
+        "texto": "Does a Condition Business Rule modify data?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Yes"
+          },
+          {
+            "id": "opt_b",
+            "texto": "No"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nBusiness Rules"
+      },
+      {
+        "id": "101-p1789423705188",
+        "texto": "What is a Product Reference Type?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Product-to-Classification"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Product-to-Product"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Product-to-Asset"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Product-to-Entity"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nReferences"
+      },
+      {
+        "id": "101-p1789423977892",
+        "texto": "What is a Reference?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "A hierarchy level"
+          },
+          {
+            "id": "opt_b",
+            "texto": "A connection between two objects"
+          },
+          {
+            "id": "opt_c",
+            "texto": "A workflow state"
+          },
+          {
+            "id": "opt_d",
+            "texto": "A publication section"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nReferences"
+      },
+      {
+        "id": "101-p1789424487029",
+        "texto": "What is an Image and Document Reference Type?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Product-to-Asset"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Asset-to-Asset"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Product-to-Product"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Product-to-Entity"
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": "Topic\nReferences"
+      },
+      {
+        "id": "101-p1789424607626",
+        "texto": "What is a Classification Reference Type?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Product-to-Product"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Product-to-Asset"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Product-to-Workflow"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Product-to-Classification"
+          }
+        ],
+        "respuesta_correcta": "opt_d",
+        "explicacion": "Topic\nReferences"
+      },
+      {
+        "id": "101-p1789424712304",
+        "texto": "What is the difference between References and Referenced By?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "References show sources and Referenced By shows targets"
+          },
+          {
+            "id": "opt_b",
+            "texto": "References show targets and Referenced By shows sources"
+          },
+          {
+            "id": "opt_c",
+            "texto": "There is no difference"
+          },
+          {
+            "id": "opt_d",
+            "texto": "References are only used for Products"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nReferences"
+      },
+      {
+        "id": "101-p1789424805013",
+        "texto": "What is PDX Onboarding?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "A solution used to export data to marketplaces"
+          },
+          {
+            "id": "opt_b",
+            "texto": "A solution used to collect product data from suppliers"
+          },
+          {
+            "id": "opt_c",
+            "texto": "A workflow tool"
+          },
+          {
+            "id": "opt_d",
+            "texto": "A hierarchy"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nPDX Onboarding"
+      },
+      {
+        "id": "101-p1789425053283",
+        "texto": "Who owns the PDX Onboarding platform?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Supplier"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Consumer"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Retailer"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Marketplace"
+          }
+        ],
+        "respuesta_correcta": "opt_c",
+        "explicacion": "Topic\nPDX Onboarding"
+      },
+      {
+        "id": "101-p1789425108301",
+        "texto": "Can PDX Onboarding perform attribute mappings and value transformations?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Yes"
+          },
+          {
+            "id": "opt_b",
+            "texto": "No"
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": "Topic\nPDX Onboarding"
+      },
+      {
+        "id": "101-p1789425192813",
+        "texto": "What is PDX Syndication?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "A workflow module"
+          },
+          {
+            "id": "opt_b",
+            "texto": "A solution used to distribute product data to marketplaces"
+          },
+          {
+            "id": "opt_c",
+            "texto": "An entity model"
+          },
+          {
+            "id": "opt_d",
+            "texto": "A validation framework"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nPDX Syndication"
+      },
+      {
+        "id": "101-p1789425288130",
+        "texto": "What must happen before product data can be syndicated?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Data must be approved"
+          },
+          {
+            "id": "opt_b",
+            "texto": "A workflow must be deleted"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Data must be archived"
+          },
+          {
+            "id": "opt_d",
+            "texto": "An LOV must be created"
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": "Topic\nPDX Syndication"
+      },
+      {
+        "id": "101-p1789425380823",
+        "texto": "Which data models are preconfigured in STEP CMDM?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "ERP and CRM"
+          },
+          {
+            "id": "opt_b",
+            "texto": "B2B and B2C"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Supplier and Retailer"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Customer and Product"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nEntities Data Model"
+      },
+      {
+        "id": "101-p1789425494088",
+        "texto": "What is an Entity?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "A product category"
+          },
+          {
+            "id": "opt_b",
+            "texto": "An object used to model customer-related information"
+          },
+          {
+            "id": "opt_c",
+            "texto": "An asset type"
+          },
+          {
+            "id": "opt_d",
+            "texto": "An export definition"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Entities"
+      },
+      {
+        "id": "101-p1789425538441",
+        "texto": "Do Entities support inheritance?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Yes"
+          },
+          {
+            "id": "opt_b",
+            "texto": "No"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Entities"
+      },
+      {
+        "id": "101-p1789425606527",
+        "texto": "What can an Entity represent?",
+        "tipo": "seleccion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "A Person"
+          },
+          {
+            "id": "opt_b",
+            "texto": "A Customer"
+          },
+          {
+            "id": "opt_c",
+            "texto": "A Location"
+          },
+          {
+            "id": "opt_d",
+            "texto": "A Workflow"
+          }
+        ],
+        "respuesta_correcta": [
+          "opt_a",
+          "opt_b",
+          "opt_c"
+        ],
+        "explicacion": "Entities"
+      },
+      {
+        "id": "101-p1789425692077",
+        "texto": "What is Geo Coding?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "A workflow assignment"
+          },
+          {
+            "id": "opt_b",
+            "texto": "The addition of coordinates to addresses"
+          },
+          {
+            "id": "opt_c",
+            "texto": "A matching algorithm"
+          },
+          {
+            "id": "opt_d",
+            "texto": "A publication structure"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "CMDM"
+      },
+      {
+        "id": "101-p1789425772489",
+        "texto": "What is Deduplication (Matching and Linking)?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "The process of deleting records"
+          },
+          {
+            "id": "opt_b",
+            "texto": "The process of identifying duplicates and creating Golden Records"
+          },
+          {
+            "id": "opt_c",
+            "texto": "The process of exporting data"
+          },
+          {
+            "id": "opt_d",
+            "texto": "The process of approving data"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nMatching and Linking"
+      },
+      {
+        "id": "101-p1789425839296",
+        "texto": "Which implementation styles are available in CMDM?",
+        "tipo": "seleccion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Consolidation"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Centralized"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Coexistence"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Registry"
+          },
+          {
+            "id": "opt_e",
+            "texto": "Approval"
+          }
+        ],
+        "respuesta_correcta": [
+          "opt_a",
+          "opt_b",
+          "opt_c",
+          "opt_d"
+        ],
+        "explicacion": "Topic\nImplementation Styles"
+      },
+      {
+        "id": "101-p1789487011259",
+        "texto": "Where should images and documents be stored in STEP?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Main Workspace"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Product Hierarchy"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Entity Hierarchy"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Alternate Classification Hierarchy"
+          }
+        ],
+        "respuesta_correcta": "opt_d",
+        "explicacion": "Topic\nAlternate Classification Hierarchy"
+      },
+      {
+        "id": "101-p1789487070889",
+        "texto": "What is displayed in the Product Tab?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "User Groups"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Workflow definitions"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Product attributes and attribute values"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Integration Endpoints"
+          }
+        ],
+        "respuesta_correcta": "opt_c",
+        "explicacion": "Topic\nWorkbench vs Web UI"
+      },
+      {
+        "id": "101-p1789487143219",
+        "texto": "Which activities can be performed in BOTH Web UI and Workbench?",
+        "tipo": "seleccion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Approve data"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Create products"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Create Object Types"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Launch workflows"
+          },
+          {
+            "id": "opt_e",
+            "texto": "Run imports using existing configurations"
+          }
+        ],
+        "respuesta_correcta": [
+          "opt_a",
+          "opt_b",
+          "opt_d",
+          "opt_e"
+        ],
+        "explicacion": "Topic\nWorkbench vs Web UI"
+      },
+      {
+        "id": "101-p1789487221161",
+        "texto": "Which activities can ONLY be performed in Workbench?",
+        "tipo": "seleccion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Create Workflow"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Create Object Types"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Create Business Rules"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Create Import/Export Configurations"
+          },
+          {
+            "id": "opt_e",
+            "texto": "Approve Products"
+          }
+        ],
+        "respuesta_correcta": [
+          "opt_a",
+          "opt_b",
+          "opt_c",
+          "opt_d"
+        ],
+        "explicacion": "Topic\nWorkbench"
+      },
+      {
+        "id": "101-p1789487274852",
+        "texto": "Which activity cannot be performed in Web UI?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Create Products"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Approve Data"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Maintain Object Types"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Start Workflows"
+          }
+        ],
+        "respuesta_correcta": "opt_c",
+        "explicacion": "Topic\nWorkbench vs Web UI"
+      },
+      {
+        "id": "101-p1789487335697",
+        "texto": "Which export methods are available in Web UI?",
+        "tipo": "seleccion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Export with Configuration"
+          },
+          {
+            "id": "opt_b",
+            "texto": "STEPXML Export Wizard"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Export Current View"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Map the Export Yourself"
+          }
+        ],
+        "respuesta_correcta": [
+          "opt_a",
+          "opt_c",
+          "opt_d"
+        ],
+        "explicacion": "Topic\nExports"
+      },
+      {
+        "id": "101-p1789487402458",
+        "texto": "What are advantages of Export Configuration Files?",
+        "tipo": "seleccion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Automatic creation of workflows"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Consistency"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Reusable mappings"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Reduced setup effort"
+          }
+        ],
+        "respuesta_correcta": [
+          "opt_b",
+          "opt_c",
+          "opt_d"
+        ],
+        "explicacion": "Topic\nExports"
+      },
+      {
+        "id": "101-p1789487467924",
+        "texto": "What can be configured through Export Manager?",
+        "tipo": "seleccion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Exported objects"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Output format"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Scheduling"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Workflow Assignees"
+          }
+        ],
+        "respuesta_correcta": [
+          "opt_a",
+          "opt_b",
+          "opt_c"
+        ],
+        "explicacion": "Topic\nExport Manager"
+      },
+      {
+        "id": "101-p1789487575268",
+        "texto": "Why are classifications commonly used to store assets?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "They support approval workflows"
+          },
+          {
+            "id": "opt_b",
+            "texto": "They provide a hierarchical structure for organization"
+          },
+          {
+            "id": "opt_c",
+            "texto": "They only support images"
+          },
+          {
+            "id": "opt_d",
+            "texto": "They enable inheritance"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nAlternate Classification Hierarchy"
+      },
+      {
+        "id": "101-p1789487652629",
+        "texto": "After executing an import, which component should be reviewed first?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Approval Workspace"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Product Tab"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Background Process"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Workflow Dashboard"
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": "Topic\nImports"
+      },
+      {
+        "id": "101-p1789487721078",
+        "texto": "Which homepage widget provides visibility into workflow states and tasks?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Product Overview"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Status Selector Homepage Widget"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Workflow Explorer"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Data Validation Widget"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nWorkflows"
+      },
+      {
+        "id": "101-p1789487960299",
+        "texto": "A retailer wants to import only pink highlighters from an Excel file. Which STEP capability should be configured?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Workflow"
+          },
+          {
+            "id": "opt_b",
+            "texto": "LOV"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Business Rule"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Completeness Score"
+          }
+        ],
+        "respuesta_correcta": "opt_c",
+        "explicacion": "Topic\nBusiness Rules / Imports"
+      },
+      {
+        "id": "101-p1789488803349",
+        "texto": "A company imports pens but wants to exclude all gel pens. Which functionality should be added to the import process?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Attribute Mapping"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Business Rule"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Approval Rule"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Geo Coding"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nBusiness Rules / Imports"
+      },
+      {
+        "id": "101-p1789488933068",
+        "texto": "Company A supplies products to Company B, which sells them to consumers. Company A uploads product data into Company B's portal. Which solution is being used?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "PDX Syndication"
+          },
+          {
+            "id": "opt_b",
+            "texto": "CMDM"
+          },
+          {
+            "id": "opt_c",
+            "texto": "PDX Onboarding"
+          },
+          {
+            "id": "opt_d",
+            "texto": "OIEP"
+          }
+        ],
+        "respuesta_correcta": "opt_c",
+        "explicacion": "Topic\nPDX Onboarding"
+      },
+      {
+        "id": "101-p1789489009696",
+        "texto": "A supplier provides dimensions in centimeters, but the retailer requires inches. Which functionality should be used?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Reference Type"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Transformation"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Mapping"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Completeness Score"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "Topic\nPDX Onboarding"
+      },
+      {
+        "id": "101-p1789489074724",
+        "texto": "A supplier uses \"Product Description\" while the retailer uses \"Marketing Description\". How can this difference be handled?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Attribute Mapping"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Data Container"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Geo Coding"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Validation Base Type"
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": "Topic\nPDX Onboarding"
+      },
+      {
+        "id": "101-p1789489143158",
+        "texto": "Which tool helps reduce returns caused by incorrect addresses?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Geo Coding"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Syndication"
+          },
+          {
+            "id": "opt_c",
+            "texto": "STEPXML"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Loqate Address Validation"
+          }
+        ],
+        "respuesta_correcta": "opt_d",
+        "explicacion": "Topic\nCMDM"
+      },
+      {
+        "id": "101-p1789489207976",
+        "texto": "Which capability helps optimize deliveries to multiple locations?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Logate"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Deduplication"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Geo Coding"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Workflow"
+          }
+        ],
+        "respuesta_correcta": "opt_c",
+        "explicacion": "Topic\nCMDM"
+      },
+      {
+        "id": "101-p1789489292275",
+        "texto": "A company wants to identify duplicate customer records and create Golden Records. Which functionality should be used?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Workflow"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Geo Coding"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Matching and Linking"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Import Manager"
+          }
+        ],
+        "respuesta_correcta": "opt_c",
+        "explicacion": "Topic\nMatching & Linking"
+      },
+      {
+        "id": "101-p1789489657509",
+        "texto": "Which components appear in the PDX ecosystem diagram?",
+        "tipo": "opcion_multiple",
+        "imagen": "assets/img/Picture2.jpg",
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Supplier → PDX Onboarding → PDX Syndication → Marketplace"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Supplier → PDX Syndication → PDX Onboarding → Marketplace"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Marketplace→ PDX Syndication → PDX Onboarding → Supplier"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Marketplace→ PDX Onboarding → PDX Syndication → Supplier"
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": "Topic\nPDX"
+      }
+    ]
+  },
+  "240": {
+    "id": "240",
+    "nombre": "Data Modeling 240",
+    "version": "1.0.0",
+    "instrucciones": "You will be equipped with the knowledge and skills to build a data model in STEP, focusing on the product domain, built from a given conceptual design of the customer’s requirements.",
+    "datos_generales": {
+      "tiempo_minutos": 60,
+      "total_preguntas": 24,
+      "minimo_aprobar": 80,
+      "temas": [
+        "Product Taxonomy",
+        "Attributes",
+        "Alternate taxonomies",
+        "Extending the data model",
+        "Supplier ",
+        "Data localization"
+      ]
+    },
+    "preguntas": [
+      {
+        "id": "240-p1796150623932",
+        "texto": "Which configuration option allows you to sort the values within a List of Values?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Use IDs to sort values"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Sort values alphabetically by Name"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Allow users to add values dynamically"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Enable dimension dependency on the LOV"
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796150691178",
+        "texto": "Acme Electronics manages its catalog using a product hierarchy where a parent Family Sales Item (e.g., a 65-inch Smart TV) contains multiple child Sales Item (e.g., regional SKUs). General accessories are linked at the Family Sales Item level, while specific accessories are linked directly at the Sales Item level. When viewing a child Sales Item, users must see both the accessories linked to its parent family and the specific accessories linked directly to the SKU itself. Which Reference Type and inherence setting should be configured?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Product to Product reference with inheritance set to Accumlative"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Product to Product reference with inheritance set to Inherited"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Product to Classification link with inheritance set to Accumulative"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Product to Product reference with inheritance set to None"
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796150750909",
+        "texto": "What action results in an attribute becoming an Orphan Attribute in STEP?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Setting the attribute’s valid Object Types to None"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Deleting all populated values for the attribute across all workspaces"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Removing an existing attribute from its Attribute group or where it is referenced"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Changing the attribute’s type from Description Attribute to Specification Attribute"
+          }
+        ],
+        "respuesta_correcta": "opt_c",
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796150811155",
+        "texto": "A retail company wants to link high-resolution product photos and PDF user manuals to its Sales Item objects in STEP. Which Reference Type should be used to associate an image or document asset with a product?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Product to Classification Link Typez, with Sales Item as the source and Asset Folder as the Target"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Image and Document Reference Type, with Sales Item as the source and Product Image or corresponding Asset Object as the target"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Asset to Product Reference Type, with Product Image as the source and Sales item as the target"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Product to Product Reference Type, with Sales Item as the source and Digital Asset as the target"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796150884050",
+        "texto": "Global Distribution Co. sources products from multiple external suppliers and needs to track which products are supplied by each vendor, along with supplier-specific details (such as supplier SKU, lead time, or cost). How should this relationship and data model be structured?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Create a dedicated node for each Supplier within the PPH and use Specification Attribute to detail the supplier specific product information"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Store all supplier names and product details inside a multi-valued Description Attribute directly on the Sales Item"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Create a Classification hierarchy for Suppliers an inherit all supplier pricing attributes dos to the Product root node"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Use an Asset Reference Type to Link PDF supplier catalogs directly to the Family Sales Item."
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796150980732",
+        "texto": "Which of the following are key characteristics of an Entity Object Type in STEP?",
+        "tipo": "seleccion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Does not require user approval"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Does not support attribute value inheritance down the hierarchy"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Automatically generates product variants based on dimension dependencies"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Can only be linked to assets and never referenced by products"
+          },
+          {
+            "id": "opt_e",
+            "texto": "It supports linking Specification Attributes directly at the Entity root node for child inheritance"
+          }
+        ],
+        "respuesta_correcta": [
+          "opt_a",
+          "opt_b"
+        ],
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796151073045",
+        "texto": "Which type of attribute is valid across all classifications or nodes within a Primary Product Hierarchy without needing to be linked to specific nodes?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Specification Attributes"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Description Attributes"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Calculated Attributes"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Orphan Attributes"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796151165009",
+        "texto": "What are the primary purposes of creating and using Attribute Groups in STEP?",
+        "tipo": "seleccion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Organizing and maintaining attributes in a structured hierarchy within System Setup"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Defining the data type and validation base type for all attributes inside the group"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Controlling how attributes are grouped and displayed in the UI (Web UI and STEP Workbench)"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Managing user priviligies and security permissions for viewing or editing specifics sets of attributes"
+          },
+          {
+            "id": "opt_e",
+            "texto": "Automatically linking all attributes in the group to the PPH root node."
+          }
+        ],
+        "respuesta_correcta": [
+          "opt_a",
+          "opt_c",
+          "opt_d"
+        ],
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796162257641",
+        "texto": "9.\tA data modeler has created a Description Attribute that is currently visible only on Family Sales Item objects, and now needs the same attribute to also be available and visible on Sales Item objects. Looking at the Attribute editor in Step System Setup, which tab must be configured to allow this attribute to be used on additional product object type?",
+        "tipo": "opcion_multiple",
+        "imagen": "assets/img/DataModeling-ValidityReference.png",
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Attribute"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Validity"
+          },
+          {
+            "id": "opt_c",
+            "texto": "References"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Log"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796162317902",
+        "texto": "When implementing business logic in STEP, what is the architectural rule or relationship between using Calculated Attributes and Business Rules?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Calculated Attributes can only be used on Descriptio Attributes, while business Rules are restricted so Specification Attributes"
+          },
+          {
+            "id": "opt_b",
+            "texto": "There is no restriction preventing their combined used; both can be used together in the data model"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Once a Business Rules is assigned to an Object Type, Calculated Attributes are automatically disabled for that object to prevent circular dependencies"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Calculated Attributes must be executed first via an Import Configuration before a Business Rules can read their values"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796162396676",
+        "texto": "Which of the following are key characteristics of Calculated Attributes in STEP?",
+        "tipo": "seleccion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Their values are calculated dynamically and are not stored in the STEP database"
+          },
+          {
+            "id": "opt_b",
+            "texto": "They can be manually edited by users in the WEB UI"
+          },
+          {
+            "id": "opt_c",
+            "texto": "They are exclusively available for Specification Attributes and cannot be used as Description Attributes"
+          },
+          {
+            "id": "opt_d",
+            "texto": "They Require a JavaScript Business Action to recalculated whenever a dependent attribute changes."
+          },
+          {
+            "id": "opt_e",
+            "texto": "Their values cannot be searched directly using standard attribute values searches in STEP"
+          }
+        ],
+        "respuesta_correcta": [
+          "opt_a",
+          "opt_e"
+        ],
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796162588405",
+        "texto": "When organizing products into an alternate structure such as website navigation tree or using a Classification Hierarchy. Which configuration type must be used to associate products with classification nodes?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Product to Classification Link Type"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Product to Classification Reference Type"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Classification to Product Reference Type"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Product to Product Reference Type"
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796162913894",
+        "texto": "Which configuration property or column is used in STEP to control the order in which attributes are displayed on a product?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Attribute priority"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Display Sequence"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Sort Order Index"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Hierarchy rank"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796163163298",
+        "texto": "ACME wants to sell a “Work-from-home Starter Kit” (a bundle) that combines an existing desk lamp, an ergonomic mouse, and a laptop stand each belonging to different products categories under a single sellable SKU. Who should the data model and relationship for this bundle be configured?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Create a classification Hierarchy for kits and use a Product to Classification Link Type to group the individual Sales Items"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Create a bundle as a child node directly beneath one of the component’s family Sales Items and inherit the remaining components via Assets Reference type"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Model the bundle as a dedicated Product Object Type within a separate branch/level of the PPH and link it to the component Sales Items using a Product to Product reference Type."
+          },
+          {
+            "id": "opt_d",
+            "texto": "Use a multi-valued Specification Attribute on a standard Sales Item to store the IDs of the bundle components without creating product references"
+          }
+        ],
+        "respuesta_correcta": "opt_c",
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796163269799",
+        "texto": "15.\tA german company maintains two products attributes, Warranty and Terms in STEP, The company is expanding its catalog and needs to introduce a new context, DE-de, so that these two attributes can store region-specific legal terms and localized German text independently from other markets. What must be configured on the Warranty and Terms attributes to support this new context?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Set the validation Base Type of both attributes to Context-Specific Text"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Enable inherit values on the PPH root node for the DE-de context"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Assign the DE-de context directly as a Valid Object Type tab of both attributes"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Configure a dimension dependency on both attributes for Country and Language"
+          }
+        ],
+        "respuesta_correcta": "opt_d",
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796226901626",
+        "texto": "How to move the Sales Item object must now be allowed to exist directly under Level 2. What configuration change must be made in STEP System Setup to allow this hierarchy structure?",
+        "tipo": "opcion_multiple",
+        "imagen": "assets/img/DataModeling-PPHChangeLevel.png",
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Select the Sales Item Object Type, open the reference tab, and add level 2 under the Parent"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Select the level 2 and link the Sales Item attriute group on the validity tab"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Create a Product to Product Reference Type with Level 2 as the source and Sales Item as the target"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Change the dimension dependency of the Sales Item Object Type to inherit directly from level 2"
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796226957066",
+        "texto": "Apex retail Group operates a Buy-Side / Sell-Side product data model in STEP, where raw product data is ingested from multiple external vendors and the consolidated, enriched and structured into a master commercial catalog for e-commerce. Which hierarchy structure must be configured to house and manage both?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Primary Product Hierarchy using dedicated branches or levels to separate Buy Side supplier structure from the Sell Side commercial structure"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Alternate Classification Hierarchy linking supplier products to commercial categories via Product to Classification Link Types"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Asset hierarchy storing supplier catalogs and commercials SKUs as digital asset folder"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Entity hierarchy configuring non-revisable supplier entities for Buy-Side data and customer entities for Sell-Side."
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796227014851",
+        "texto": "A specification Attribute is already valid for the Sales Item object type and is currently linked to Category X in the product hierarchy. You now need the same attribute to e inherited and editable on Sales Item object located under category Z. Where in STEP must you perform this configuration?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "On the Validity tab on the Sales Item Object Type in System Setup"
+          },
+          {
+            "id": "opt_b",
+            "texto": "On the Attribute tab of the Specification Attribute editor"
+          },
+          {
+            "id": "opt_c",
+            "texto": "On the Reference tab of Category Z in the Tree"
+          },
+          {
+            "id": "opt_d",
+            "texto": "On the log Tab of Category X to copy its attribute links to Category Z"
+          }
+        ],
+        "respuesta_correcta": "opt_c",
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796227070892",
+        "texto": "A merchandising team wants specific product attributes to appear in a customized, logical order rather than alphabetically when viewing products in STEP. How can you configure a specific display order for attributes across the product hierarchy?",
+        "tipo": "seleccion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Populated a numeric value in the Display Sequence metadata field on the Attribute definition in System Setup"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Rename the Attribute IDs with numeric prefixies so STEP sorts the sequentially"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Enter a numeric value Display Sequence column under the Linked Attributes from Product Hierarchy flipper on the PPH node’s References tab"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Configure a LOV cross-validation Business condition to enforce attribute rendering order"
+          },
+          {
+            "id": "opt_e",
+            "texto": "Set the Dimension Dependency of each attribute to sort by display priority"
+          }
+        ],
+        "respuesta_correcta": [
+          "opt_a",
+          "opt_c"
+        ],
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796227127774",
+        "texto": "An e-commerce company manages its master catalog of sellable products in the PPH, organized by product category. The merchandising team now needs an alternate way to organize and view which sellable items are sourced from different external supplier-allowing a single product to be associated with multiple suppliers without duplicating the product object in the PPH. Which data modeling structure should be configured?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Duplicate each Sales Item under multiple Supplier folders within the PPH"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Store all supplier structures inside the Asset Hierarchy using Product Image references"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Create a separate LOV for each supplier and enable Dimension Dependecy on the Sales Item Object Type"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Create an Alternate Classification Hierarchy for suppliers and associate the Products using a Product to Classification Link Type"
+          }
+        ],
+        "respuesta_correcta": "opt_d",
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796227400021",
+        "texto": "Which two statements accurately describe the default behavior of Validation Base Types when configuring attributes in STEP?",
+        "tipo": "seleccion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Numeric validation base types automatically append a default unit of measure upon creation"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Text validation base types automatically reject numeric digits unless the Allow numbers checkbox is enabled"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Date validation base types always enforce a default input mask/format"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Text validation baser types allow numeric characters by default unless restricted by a specific input mask"
+          },
+          {
+            "id": "opt_e",
+            "texto": "Date validation base types store values without any format validation unless a custom regular expression is configured"
+          }
+        ],
+        "respuesta_correcta": [
+          "opt_c",
+          "opt_d"
+        ],
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796227520738",
+        "texto": "Which statement is always true regarding the Revisability settings of an Entity Objects type in STEP?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "A Non-revisable entity can only be modified through an inbound Integration Endpoint"
+          },
+          {
+            "id": "opt_b",
+            "texto": "A globally revisable entity automatically inherits attribute values from its parent entity node upon creation"
+          },
+          {
+            "id": "opt_c",
+            "texto": "A globally revisable entity does not require end-user approval to move changes from the Main workspace to the Approved workspace"
+          },
+          {
+            "id": "opt_d",
+            "texto": "A Non-revisable entity does not require end -user approval as changes are immediately applied without revision control"
+          }
+        ],
+        "respuesta_correcta": "opt_d",
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796227590163",
+        "texto": "A company configures a Calculated Attribute in STEP to dynamically display a product’s Discount Price using a STEP function. What limitation should the data modeler expect when end users work with this Calculated Attribute?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Its calculated values cannot be searched or filtered on in the STEP Workbench or Web UI"
+          },
+          {
+            "id": "opt_b",
+            "texto": "It can only be linked to Classification anodes and cannot be used in the PPH"
+          },
+          {
+            "id": "opt_c",
+            "texto": "It requires manual user approval every time one of its source attributes is updated"
+          },
+          {
+            "id": "opt_d",
+            "texto": "It can only be reference numeric Description Attributes and cannot combine text values"
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796227626126",
+        "texto": "A retail company wants to display a specific category banner image and a downloadable sizing guide PDF on each category landing page of its website navigation structure. What is required to configure an Image & Document Refernece type for this scenario?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Configure the Asset Object as the valid Source and  the Alternate Classification as the valid Target"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Use a product to Classification Link Type with the Asset Object selected as the link target"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Configure the Alternate Classification as the valid Source and the corresponding Asset as the valid Target"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Enable dimension dependency on the Asset root node and link the Classification attributes directly to the image file"
+          }
+        ],
+        "respuesta_correcta": "opt_c",
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796227711986",
+        "texto": "Can a single List of Values be shared across multiple attributes that use the lov validation base type in STEP, even when each attribute only requires a subset of those values?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "No: each attribute with a LOV validation base type must be linked to its own dedicated LOV object"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Yes: a single LOV can be assigned to multiple attributes, and Business conditions (such as LOV cross-validation) or filters can be used to restrict which values are valid for each attribute"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Yes, but only if the lov is configured as non-revisable and has fewer than 100 values"
+          },
+          {
+            "id": "opt_d",
+            "texto": "No, sharing an LOV across multiple attributes automatically merges their values into a single Calculated Attribute"
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796227733289",
+        "texto": "Can display sequence values to be applied to Attribute Groups in the Step to control the order in which attribute groups are displayed?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "True"
+          },
+          {
+            "id": "opt_b",
+            "texto": "False"
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": ""
+      },
+      {
+        "id": "240-p1796227777219",
+        "texto": "What are the required steps to model a Product Bundle in STEP?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Configure a Calculated Attribute on a Standard Sales Item to automatically merge the SKUs of all bundled products without creating new object"
+          },
+          {
+            "id": "opt_b",
+            "texto": "Create an Alternate Classification node for the bundle and assign the component products using a Product to Classification Link Type"
+          },
+          {
+            "id": "opt_c",
+            "texto": "Create a new Asset Object Type for the bundle and lin the component products using an Image & Document Reference Type"
+          },
+          {
+            "id": "opt_d",
+            "texto": "Create a new Product Object Type for the bundle and configure a Product-to-Product Reference Type to link the bundle to its component products"
+          }
+        ],
+        "respuesta_correcta": "opt_d",
+        "explicacion": ""
+      }
+    ]
+  },
+  "241": {
+    "id": "241",
+    "nombre": "Data Management 241",
+    "version": "1.0.0",
+    "instrucciones": "In this course, you will learn how to work with different import and export processes across various types of data sources.",
+    "datos_generales": {
+      "tiempo_minutos": 60,
+      "total_preguntas": 31,
+      "minimo_aprobar": 80,
+      "temas": [
+        "Capture data",
+        "Maintain data",
+        "Distribute Data"
+      ]
+    },
+    "preguntas": [
+      {
+        "id": "241-p1",
+        "texto": "¿Cuál es el propósito principal de la capa de Solution Fundamentals en la arquitectura corporativa?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Establecer los estándares de diseño, seguridad y componentes base compartidos."
+          },
+          {
+            "id": "opt_b",
+            "texto": "Gestionar exclusivamente las consultas SQL sin validaciones."
+          },
+          {
+            "id": "opt_c",
+            "texto": "Reemplazar los motores de base de datos relacionales."
+          },
+          {
+            "id": "opt_d",
+            "texto": "Eliminar la necesidad de autenticación de usuarios."
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": "Solution Fundamentals 101 sienta las bases transversales de arquitectura, seguridad y gobernanza aplicadas en todas las implementaciones."
+      },
+      {
+        "id": "241-p2",
+        "texto": "Al planificar el despliegue de una solución, ¿qué principio asegura que los cambios no impacten a usuarios productivos?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Despliegue directo en caliente sobre producción."
+          },
+          {
+            "id": "opt_b",
+            "texto": "Separación estricta de entornos (Desarrollo, Pruebas y Producción)."
+          },
+          {
+            "id": "opt_c",
+            "texto": "Eliminación de la fase de homologación y QA."
+          },
+          {
+            "id": "opt_d",
+            "texto": "Compartir la misma base de datos en todos los niveles."
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "La segregación de ambientes permite aislar riesgos y probar exhaustivamente antes del pase a producción."
+      }
+    ]
+  },
+  "242": {
+    "id": "242",
+    "nombre": "Workflows and Web UI 242",
+    "version": "1.0.0",
+    "instrucciones": "In this course, you will get the knowledge and skills to build functional workflows and web user interfaces in STEP to meet the customer’s business requirements",
+    "datos_generales": {
+      "tiempo_minutos": 60,
+      "total_preguntas": 31,
+      "minimo_aprobar": 80,
+      "temas": [
+        "AWorkflows",
+        "WebUI",
+        "Business Rules"
+      ]
+    },
+    "preguntas": [
+      {
+        "id": "242-p1",
+        "texto": "¿Cuál es el propósito principal de la capa de Solution Fundamentals en la arquitectura corporativa?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Establecer los estándares de diseño, seguridad y componentes base compartidos."
+          },
+          {
+            "id": "opt_b",
+            "texto": "Gestionar exclusivamente las consultas SQL sin validaciones."
+          },
+          {
+            "id": "opt_c",
+            "texto": "Reemplazar los motores de base de datos relacionales."
+          },
+          {
+            "id": "opt_d",
+            "texto": "Eliminar la necesidad de autenticación de usuarios."
+          }
+        ],
+        "respuesta_correcta": "opt_a",
+        "explicacion": "Solution Fundamentals 101 sienta las bases transversales de arquitectura, seguridad y gobernanza aplicadas en todas las implementaciones."
+      },
+      {
+        "id": "242-p2",
+        "texto": "Al planificar el despliegue de una solución, ¿qué principio asegura que los cambios no impacten a usuarios productivos?",
+        "tipo": "opcion_multiple",
+        "imagen": null,
+        "opciones": [
+          {
+            "id": "opt_a",
+            "texto": "Despliegue directo en caliente sobre producción."
+          },
+          {
+            "id": "opt_b",
+            "texto": "Separación estricta de entornos (Desarrollo, Pruebas y Producción)."
+          },
+          {
+            "id": "opt_c",
+            "texto": "Eliminación de la fase de homologación y QA."
+          },
+          {
+            "id": "opt_d",
+            "texto": "Compartir la misma base de datos en todos los niveles."
+          }
+        ],
+        "respuesta_correcta": "opt_b",
+        "explicacion": "La segregación de ambientes permite aislar riesgos y probar exhaustivamente antes del pase a producción."
+      }
+    ]
+  }
+}

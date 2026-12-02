@@ -103,10 +103,10 @@
           class="px-3 py-1.5 rounded-lg font-medium transition-all bg-white shadow-xs text-apple-dark">
           <i class="fa-solid fa-book-open mr-1.5 text-apple-blue text-[10px]"></i> Exámenes
         </button>
-<!--         <button id="nav-preguntas" onclick="app.cambiarVistaPrincipal('preguntas')"
+<!--          <button id="nav-preguntas" onclick="app.cambiarVistaPrincipal('preguntas')"
           class="px-3 py-1.5 rounded-lg font-medium transition-all text-apple-subtext hover:text-apple-dark">
           <i class="fa-solid fa-pen-to-square mr-1.5 text-amber-500 text-[10px]"></i> Preguntas
-        </button> -->
+        </button>  -->
       </div>
     </div>
   </header>
@@ -3016,69 +3016,794 @@
         ]
       },
       "240": {
-        id: "240",
-        nombre: "Data Modeling 240",
-        version: "1.0.0",
-        instrucciones: "You will be equipped with the knowledge and skills to build a data model in STEP, focusing on the product domain, built from a given conceptual design of the customer’s requirements.",
-        datos_generales: {
-          tiempo_minutos: 60,
-          total_preguntas: 24,
-          minimo_aprobar: 80,
-          temas: ["Product Taxonomy", "Attributes", "Alternate taxonomies", "Extending the data model", "Supplier ", "Data localization"]
+        "id": "240",
+        "nombre": "Data Modeling 240",
+        "version": "1.0.0",
+        "instrucciones": "You will be equipped with the knowledge and skills to build a data model in STEP, focusing on the product domain, built from a given conceptual design of the customer’s requirements.",
+        "datos_generales": {
+          "tiempo_minutos": 60,
+          "total_preguntas": 24,
+          "minimo_aprobar": 80,
+          "temas": [
+            "Product Taxonomy",
+            "Attributes",
+            "Alternate taxonomies",
+            "Extending the data model",
+            "Supplier ",
+            "Data localization"
+          ]
         },
-        preguntas: [
+        "preguntas": [
           {
-            "id": "240-p1",
-            "texto": "¿Qué condición es indispensable para que una entidad cumpla con la Primera Forma Normal (1FN)?",
+            "id": "240-p1796150623932",
+            "texto": "Which configuration option allows you to sort the values within a List of Values?",
             "tipo": "opcion_multiple",
             "imagen": null,
             "opciones": [
-              { "id": "opt_a", "texto": "Todos los atributos deben contener valores atómicos e indivisibles." },
-              { "id": "opt_b", "texto": "Debe contar obligatoriamente con una clave foránea hacia tres tablas." },
-              { "id": "opt_c", "texto": "Todas las columnas deben ser de tipo numérico entero." },
-              { "id": "opt_d", "texto": "No puede tener una clave primaria definida." }
+              {
+                "id": "opt_a",
+                "texto": "Use IDs to sort values"
+              },
+              {
+                "id": "opt_b",
+                "texto": "Sort values alphabetically by Name"
+              },
+              {
+                "id": "opt_c",
+                "texto": "Allow users to add values dynamically"
+              },
+              {
+                "id": "opt_d",
+                "texto": "Enable dimension dependency on the LOV"
+              }
             ],
             "respuesta_correcta": "opt_a",
-            "explicacion": "1FN exige atomicidad: cada columna debe albergar un único valor indivisible y no existir grupos repetitivos."
+            "explicacion": ""
           },
           {
-            "id": "240-p2",
-            "texto": "Para representar una relación Muchos a Muchos (N:M) entre 'Estudiantes' y 'Cursos', ¿cuál es la estructura recomendada?",
+            "id": "240-p1796150691178",
+            "texto": "Acme Electronics manages its catalog using a product hierarchy where a parent Family Sales Item (e.g., a 65-inch Smart TV) contains multiple child Sales Item (e.g., regional SKUs). General accessories are linked at the Family Sales Item level, while specific accessories are linked directly at the Sales Item level. When viewing a child Sales Item, users must see both the accessories linked to its parent family and the specific accessories linked directly to the SKU itself. Which Reference Type and inherence setting should be configured?",
             "tipo": "opcion_multiple",
             "imagen": null,
             "opciones": [
-              { "id": "opt_a", "texto": "Crear una tabla intermedia asociativa (ej. 'Inscripciones') con llaves foráneas." },
-              { "id": "opt_b", "texto": "Almacenar listas de texto separadas por comas en una sola celda." },
-              { "id": "opt_c", "texto": "Duplicar la tabla de Estudiantes para cada curso existente." },
-              { "id": "opt_d", "texto": "Fusionar ambas entidades en una sola tabla no normalizada." }
+              {
+                "id": "opt_a",
+                "texto": "Product to Product reference with inheritance set to Accumlative"
+              },
+              {
+                "id": "opt_b",
+                "texto": "Product to Product reference with inheritance set to Inherited"
+              },
+              {
+                "id": "opt_c",
+                "texto": "Product to Classification link with inheritance set to Accumulative"
+              },
+              {
+                "id": "opt_d",
+                "texto": "Product to Product reference with inheritance set to None"
+              }
             ],
             "respuesta_correcta": "opt_a",
-            "explicacion": "Las relaciones N:M se descomponen en dos relaciones 1:N utilizando una tabla intermedia o de unión que garantiza integridad."
+            "explicacion": ""
+          },
+          {
+            "id": "240-p1796150750909",
+            "texto": "What action results in an attribute becoming an Orphan Attribute in STEP?",
+            "tipo": "opcion_multiple",
+            "imagen": null,
+            "opciones": [
+              {
+                "id": "opt_a",
+                "texto": "Setting the attribute’s valid Object Types to None"
+              },
+              {
+                "id": "opt_b",
+                "texto": "Deleting all populated values for the attribute across all workspaces"
+              },
+              {
+                "id": "opt_c",
+                "texto": "Removing an existing attribute from its Attribute group or where it is referenced"
+              },
+              {
+                "id": "opt_d",
+                "texto": "Changing the attribute’s type from Description Attribute to Specification Attribute"
+              }
+            ],
+            "respuesta_correcta": "opt_c",
+            "explicacion": ""
+          },
+          {
+            "id": "240-p1796150811155",
+            "texto": "A retail company wants to link high-resolution product photos and PDF user manuals to its Sales Item objects in STEP. Which Reference Type should be used to associate an image or document asset with a product?",
+            "tipo": "opcion_multiple",
+            "imagen": null,
+            "opciones": [
+              {
+                "id": "opt_a",
+                "texto": "Product to Classification Link Typez, with Sales Item as the source and Asset Folder as the Target"
+              },
+              {
+                "id": "opt_b",
+                "texto": "Image and Document Reference Type, with Sales Item as the source and Product Image or corresponding Asset Object as the target"
+              },
+              {
+                "id": "opt_c",
+                "texto": "Asset to Product Reference Type, with Product Image as the source and Sales item as the target"
+              },
+              {
+                "id": "opt_d",
+                "texto": "Product to Product Reference Type, with Sales Item as the source and Digital Asset as the target"
+              }
+            ],
+            "respuesta_correcta": "opt_b",
+            "explicacion": ""
+          },
+          {
+            "id": "240-p1796150884050",
+            "texto": "Global Distribution Co. sources products from multiple external suppliers and needs to track which products are supplied by each vendor, along with supplier-specific details (such as supplier SKU, lead time, or cost). How should this relationship and data model be structured?",
+            "tipo": "opcion_multiple",
+            "imagen": null,
+            "opciones": [
+              {
+                "id": "opt_a",
+                "texto": "Create a dedicated node for each Supplier within the PPH and use Specification Attribute to detail the supplier specific product information"
+              },
+              {
+                "id": "opt_b",
+                "texto": "Store all supplier names and product details inside a multi-valued Description Attribute directly on the Sales Item"
+              },
+              {
+                "id": "opt_c",
+                "texto": "Create a Classification hierarchy for Suppliers an inherit all supplier pricing attributes dos to the Product root node"
+              },
+              {
+                "id": "opt_d",
+                "texto": "Use an Asset Reference Type to Link PDF supplier catalogs directly to the Family Sales Item."
+              }
+            ],
+            "respuesta_correcta": "opt_a",
+            "explicacion": ""
+          },
+          {
+            "id": "240-p1796150980732",
+            "texto": "Which of the following are key characteristics of an Entity Object Type in STEP?",
+            "tipo": "seleccion_multiple",
+            "imagen": null,
+            "opciones": [
+              {
+                "id": "opt_a",
+                "texto": "Does not require user approval"
+              },
+              {
+                "id": "opt_b",
+                "texto": "Does not support attribute value inheritance down the hierarchy"
+              },
+              {
+                "id": "opt_c",
+                "texto": "Automatically generates product variants based on dimension dependencies"
+              },
+              {
+                "id": "opt_d",
+                "texto": "Can only be linked to assets and never referenced by products"
+              },
+              {
+                "id": "opt_e",
+                "texto": "It supports linking Specification Attributes directly at the Entity root node for child inheritance"
+              }
+            ],
+            "respuesta_correcta": [
+              "opt_a",
+              "opt_b"
+            ],
+            "explicacion": ""
+          },
+          {
+            "id": "240-p1796151073045",
+            "texto": "Which type of attribute is valid across all classifications or nodes within a Primary Product Hierarchy without needing to be linked to specific nodes?",
+            "tipo": "opcion_multiple",
+            "imagen": null,
+            "opciones": [
+              {
+                "id": "opt_a",
+                "texto": "Specification Attributes"
+              },
+              {
+                "id": "opt_b",
+                "texto": "Description Attributes"
+              },
+              {
+                "id": "opt_c",
+                "texto": "Calculated Attributes"
+              },
+              {
+                "id": "opt_d",
+                "texto": "Orphan Attributes"
+              }
+            ],
+            "respuesta_correcta": "opt_b",
+            "explicacion": ""
+          },
+          {
+            "id": "240-p1796151165009",
+            "texto": "What are the primary purposes of creating and using Attribute Groups in STEP?",
+            "tipo": "seleccion_multiple",
+            "imagen": null,
+            "opciones": [
+              {
+                "id": "opt_a",
+                "texto": "Organizing and maintaining attributes in a structured hierarchy within System Setup"
+              },
+              {
+                "id": "opt_b",
+                "texto": "Defining the data type and validation base type for all attributes inside the group"
+              },
+              {
+                "id": "opt_c",
+                "texto": "Controlling how attributes are grouped and displayed in the UI (Web UI and STEP Workbench)"
+              },
+              {
+                "id": "opt_d",
+                "texto": "Managing user priviligies and security permissions for viewing or editing specifics sets of attributes"
+              },
+              {
+                "id": "opt_e",
+                "texto": "Automatically linking all attributes in the group to the PPH root node."
+              }
+            ],
+            "respuesta_correcta": [
+              "opt_a",
+              "opt_c",
+              "opt_d"
+            ],
+            "explicacion": ""
+          },
+          {
+            "id": "240-p1796162257641",
+            "texto": "9.\tA data modeler has created a Description Attribute that is currently visible only on Family Sales Item objects, and now needs the same attribute to also be available and visible on Sales Item objects. Looking at the Attribute editor in Step System Setup, which tab must be configured to allow this attribute to be used on additional product object type?",
+            "tipo": "opcion_multiple",
+            "imagen": "assets/img/DataModeling-ValidityReference.png",
+            "opciones": [
+              {
+                "id": "opt_a",
+                "texto": "Attribute"
+              },
+              {
+                "id": "opt_b",
+                "texto": "Validity"
+              },
+              {
+                "id": "opt_c",
+                "texto": "References"
+              },
+              {
+                "id": "opt_d",
+                "texto": "Log"
+              }
+            ],
+            "respuesta_correcta": "opt_b",
+            "explicacion": ""
+          },
+          {
+            "id": "240-p1796162317902",
+            "texto": "When implementing business logic in STEP, what is the architectural rule or relationship between using Calculated Attributes and Business Rules?",
+            "tipo": "opcion_multiple",
+            "imagen": null,
+            "opciones": [
+              {
+                "id": "opt_a",
+                "texto": "Calculated Attributes can only be used on Descriptio Attributes, while business Rules are restricted so Specification Attributes"
+              },
+              {
+                "id": "opt_b",
+                "texto": "There is no restriction preventing their combined used; both can be used together in the data model"
+              },
+              {
+                "id": "opt_c",
+                "texto": "Once a Business Rules is assigned to an Object Type, Calculated Attributes are automatically disabled for that object to prevent circular dependencies"
+              },
+              {
+                "id": "opt_d",
+                "texto": "Calculated Attributes must be executed first via an Import Configuration before a Business Rules can read their values"
+              }
+            ],
+            "respuesta_correcta": "opt_b",
+            "explicacion": ""
+          },
+          {
+            "id": "240-p1796162396676",
+            "texto": "Which of the following are key characteristics of Calculated Attributes in STEP?",
+            "tipo": "seleccion_multiple",
+            "imagen": null,
+            "opciones": [
+              {
+                "id": "opt_a",
+                "texto": "Their values are calculated dynamically and are not stored in the STEP database"
+              },
+              {
+                "id": "opt_b",
+                "texto": "They can be manually edited by users in the WEB UI"
+              },
+              {
+                "id": "opt_c",
+                "texto": "They are exclusively available for Specification Attributes and cannot be used as Description Attributes"
+              },
+              {
+                "id": "opt_d",
+                "texto": "They Require a JavaScript Business Action to recalculated whenever a dependent attribute changes."
+              },
+              {
+                "id": "opt_e",
+                "texto": "Their values cannot be searched directly using standard attribute values searches in STEP"
+              }
+            ],
+            "respuesta_correcta": [
+              "opt_a",
+              "opt_e"
+            ],
+            "explicacion": ""
+          },
+          {
+            "id": "240-p1796162588405",
+            "texto": "When organizing products into an alternate structure such as website navigation tree or using a Classification Hierarchy. Which configuration type must be used to associate products with classification nodes?",
+            "tipo": "opcion_multiple",
+            "imagen": null,
+            "opciones": [
+              {
+                "id": "opt_a",
+                "texto": "Product to Classification Link Type"
+              },
+              {
+                "id": "opt_b",
+                "texto": "Product to Classification Reference Type"
+              },
+              {
+                "id": "opt_c",
+                "texto": "Classification to Product Reference Type"
+              },
+              {
+                "id": "opt_d",
+                "texto": "Product to Product Reference Type"
+              }
+            ],
+            "respuesta_correcta": "opt_a",
+            "explicacion": ""
+          },
+          {
+            "id": "240-p1796162913894",
+            "texto": "Which configuration property or column is used in STEP to control the order in which attributes are displayed on a product?",
+            "tipo": "opcion_multiple",
+            "imagen": null,
+            "opciones": [
+              {
+                "id": "opt_a",
+                "texto": "Attribute priority"
+              },
+              {
+                "id": "opt_b",
+                "texto": "Display Sequence"
+              },
+              {
+                "id": "opt_c",
+                "texto": "Sort Order Index"
+              },
+              {
+                "id": "opt_d",
+                "texto": "Hierarchy rank"
+              }
+            ],
+            "respuesta_correcta": "opt_b",
+            "explicacion": ""
+          },
+          {
+            "id": "240-p1796163163298",
+            "texto": "ACME wants to sell a “Work-from-home Starter Kit” (a bundle) that combines an existing desk lamp, an ergonomic mouse, and a laptop stand each belonging to different products categories under a single sellable SKU. Who should the data model and relationship for this bundle be configured?",
+            "tipo": "opcion_multiple",
+            "imagen": null,
+            "opciones": [
+              {
+                "id": "opt_a",
+                "texto": "Create a classification Hierarchy for kits and use a Product to Classification Link Type to group the individual Sales Items"
+              },
+              {
+                "id": "opt_b",
+                "texto": "Create a bundle as a child node directly beneath one of the component’s family Sales Items and inherit the remaining components via Assets Reference type"
+              },
+              {
+                "id": "opt_c",
+                "texto": "Model the bundle as a dedicated Product Object Type within a separate branch/level of the PPH and link it to the component Sales Items using a Product to Product reference Type."
+              },
+              {
+                "id": "opt_d",
+                "texto": "Use a multi-valued Specification Attribute on a standard Sales Item to store the IDs of the bundle components without creating product references"
+              }
+            ],
+            "respuesta_correcta": "opt_c",
+            "explicacion": ""
+          },
+          {
+            "id": "240-p1796163269799",
+            "texto": "15.\tA german company maintains two products attributes, Warranty and Terms in STEP, The company is expanding its catalog and needs to introduce a new context, DE-de, so that these two attributes can store region-specific legal terms and localized German text independently from other markets. What must be configured on the Warranty and Terms attributes to support this new context?",
+            "tipo": "opcion_multiple",
+            "imagen": null,
+            "opciones": [
+              {
+                "id": "opt_a",
+                "texto": "Set the validation Base Type of both attributes to Context-Specific Text"
+              },
+              {
+                "id": "opt_b",
+                "texto": "Enable inherit values on the PPH root node for the DE-de context"
+              },
+              {
+                "id": "opt_c",
+                "texto": "Assign the DE-de context directly as a Valid Object Type tab of both attributes"
+              },
+              {
+                "id": "opt_d",
+                "texto": "Configure a dimension dependency on both attributes for Country and Language"
+              }
+            ],
+            "respuesta_correcta": "opt_d",
+            "explicacion": ""
+          },
+          {
+            "id": "240-p1796226901626",
+            "texto": "How to move the Sales Item object must now be allowed to exist directly under Level 2. What configuration change must be made in STEP System Setup to allow this hierarchy structure?",
+            "tipo": "opcion_multiple",
+            "imagen": "assets/img/DataModeling-PPHChangeLevel.png",
+            "opciones": [
+              {
+                "id": "opt_a",
+                "texto": "Select the Sales Item Object Type, open the reference tab, and add level 2 under the Parent"
+              },
+              {
+                "id": "opt_b",
+                "texto": "Select the level 2 and link the Sales Item attriute group on the validity tab"
+              },
+              {
+                "id": "opt_c",
+                "texto": "Create a Product to Product Reference Type with Level 2 as the source and Sales Item as the target"
+              },
+              {
+                "id": "opt_d",
+                "texto": "Change the dimension dependency of the Sales Item Object Type to inherit directly from level 2"
+              }
+            ],
+            "respuesta_correcta": "opt_a",
+            "explicacion": ""
+          },
+          {
+            "id": "240-p1796226957066",
+            "texto": "Apex retail Group operates a Buy-Side / Sell-Side product data model in STEP, where raw product data is ingested from multiple external vendors and the consolidated, enriched and structured into a master commercial catalog for e-commerce. Which hierarchy structure must be configured to house and manage both?",
+            "tipo": "opcion_multiple",
+            "imagen": null,
+            "opciones": [
+              {
+                "id": "opt_a",
+                "texto": "Primary Product Hierarchy using dedicated branches or levels to separate Buy Side supplier structure from the Sell Side commercial structure"
+              },
+              {
+                "id": "opt_b",
+                "texto": "Alternate Classification Hierarchy linking supplier products to commercial categories via Product to Classification Link Types"
+              },
+              {
+                "id": "opt_c",
+                "texto": "Asset hierarchy storing supplier catalogs and commercials SKUs as digital asset folder"
+              },
+              {
+                "id": "opt_d",
+                "texto": "Entity hierarchy configuring non-revisable supplier entities for Buy-Side data and customer entities for Sell-Side."
+              }
+            ],
+            "respuesta_correcta": "opt_a",
+            "explicacion": ""
+          },
+          {
+            "id": "240-p1796227014851",
+            "texto": "A specification Attribute is already valid for the Sales Item object type and is currently linked to Category X in the product hierarchy. You now need the same attribute to e inherited and editable on Sales Item object located under category Z. Where in STEP must you perform this configuration?",
+            "tipo": "opcion_multiple",
+            "imagen": null,
+            "opciones": [
+              {
+                "id": "opt_a",
+                "texto": "On the Validity tab on the Sales Item Object Type in System Setup"
+              },
+              {
+                "id": "opt_b",
+                "texto": "On the Attribute tab of the Specification Attribute editor"
+              },
+              {
+                "id": "opt_c",
+                "texto": "On the Reference tab of Category Z in the Tree"
+              },
+              {
+                "id": "opt_d",
+                "texto": "On the log Tab of Category X to copy its attribute links to Category Z"
+              }
+            ],
+            "respuesta_correcta": "opt_c",
+            "explicacion": ""
+          },
+          {
+            "id": "240-p1796227070892",
+            "texto": "A merchandising team wants specific product attributes to appear in a customized, logical order rather than alphabetically when viewing products in STEP. How can you configure a specific display order for attributes across the product hierarchy?",
+            "tipo": "seleccion_multiple",
+            "imagen": null,
+            "opciones": [
+              {
+                "id": "opt_a",
+                "texto": "Populated a numeric value in the Display Sequence metadata field on the Attribute definition in System Setup"
+              },
+              {
+                "id": "opt_b",
+                "texto": "Rename the Attribute IDs with numeric prefixies so STEP sorts the sequentially"
+              },
+              {
+                "id": "opt_c",
+                "texto": "Enter a numeric value Display Sequence column under the Linked Attributes from Product Hierarchy flipper on the PPH node’s References tab"
+              },
+              {
+                "id": "opt_d",
+                "texto": "Configure a LOV cross-validation Business condition to enforce attribute rendering order"
+              },
+              {
+                "id": "opt_e",
+                "texto": "Set the Dimension Dependency of each attribute to sort by display priority"
+              }
+            ],
+            "respuesta_correcta": [
+              "opt_a",
+              "opt_c"
+            ],
+            "explicacion": ""
+          },
+          {
+            "id": "240-p1796227127774",
+            "texto": "An e-commerce company manages its master catalog of sellable products in the PPH, organized by product category. The merchandising team now needs an alternate way to organize and view which sellable items are sourced from different external supplier-allowing a single product to be associated with multiple suppliers without duplicating the product object in the PPH. Which data modeling structure should be configured?",
+            "tipo": "opcion_multiple",
+            "imagen": null,
+            "opciones": [
+              {
+                "id": "opt_a",
+                "texto": "Duplicate each Sales Item under multiple Supplier folders within the PPH"
+              },
+              {
+                "id": "opt_b",
+                "texto": "Store all supplier structures inside the Asset Hierarchy using Product Image references"
+              },
+              {
+                "id": "opt_c",
+                "texto": "Create a separate LOV for each supplier and enable Dimension Dependecy on the Sales Item Object Type"
+              },
+              {
+                "id": "opt_d",
+                "texto": "Create an Alternate Classification Hierarchy for suppliers and associate the Products using a Product to Classification Link Type"
+              }
+            ],
+            "respuesta_correcta": "opt_d",
+            "explicacion": ""
+          },
+          {
+            "id": "240-p1796227400021",
+            "texto": "Which two statements accurately describe the default behavior of Validation Base Types when configuring attributes in STEP?",
+            "tipo": "seleccion_multiple",
+            "imagen": null,
+            "opciones": [
+              {
+                "id": "opt_a",
+                "texto": "Numeric validation base types automatically append a default unit of measure upon creation"
+              },
+              {
+                "id": "opt_b",
+                "texto": "Text validation base types automatically reject numeric digits unless the Allow numbers checkbox is enabled"
+              },
+              {
+                "id": "opt_c",
+                "texto": "Date validation base types always enforce a default input mask/format"
+              },
+              {
+                "id": "opt_d",
+                "texto": "Text validation baser types allow numeric characters by default unless restricted by a specific input mask"
+              },
+              {
+                "id": "opt_e",
+                "texto": "Date validation base types store values without any format validation unless a custom regular expression is configured"
+              }
+            ],
+            "respuesta_correcta": [
+              "opt_c",
+              "opt_d"
+            ],
+            "explicacion": ""
+          },
+          {
+            "id": "240-p1796227520738",
+            "texto": "Which statement is always true regarding the Revisability settings of an Entity Objects type in STEP?",
+            "tipo": "opcion_multiple",
+            "imagen": null,
+            "opciones": [
+              {
+                "id": "opt_a",
+                "texto": "A Non-revisable entity can only be modified through an inbound Integration Endpoint"
+              },
+              {
+                "id": "opt_b",
+                "texto": "A globally revisable entity automatically inherits attribute values from its parent entity node upon creation"
+              },
+              {
+                "id": "opt_c",
+                "texto": "A globally revisable entity does not require end-user approval to move changes from the Main workspace to the Approved workspace"
+              },
+              {
+                "id": "opt_d",
+                "texto": "A Non-revisable entity does not require end -user approval as changes are immediately applied without revision control"
+              }
+            ],
+            "respuesta_correcta": "opt_d",
+            "explicacion": ""
+          },
+          {
+            "id": "240-p1796227590163",
+            "texto": "A company configures a Calculated Attribute in STEP to dynamically display a product’s Discount Price using a STEP function. What limitation should the data modeler expect when end users work with this Calculated Attribute?",
+            "tipo": "opcion_multiple",
+            "imagen": null,
+            "opciones": [
+              {
+                "id": "opt_a",
+                "texto": "Its calculated values cannot be searched or filtered on in the STEP Workbench or Web UI"
+              },
+              {
+                "id": "opt_b",
+                "texto": "It can only be linked to Classification anodes and cannot be used in the PPH"
+              },
+              {
+                "id": "opt_c",
+                "texto": "It requires manual user approval every time one of its source attributes is updated"
+              },
+              {
+                "id": "opt_d",
+                "texto": "It can only be reference numeric Description Attributes and cannot combine text values"
+              }
+            ],
+            "respuesta_correcta": "opt_a",
+            "explicacion": ""
+          },
+          {
+            "id": "240-p1796227626126",
+            "texto": "A retail company wants to display a specific category banner image and a downloadable sizing guide PDF on each category landing page of its website navigation structure. What is required to configure an Image & Document Refernece type for this scenario?",
+            "tipo": "opcion_multiple",
+            "imagen": null,
+            "opciones": [
+              {
+                "id": "opt_a",
+                "texto": "Configure the Asset Object as the valid Source and  the Alternate Classification as the valid Target"
+              },
+              {
+                "id": "opt_b",
+                "texto": "Use a product to Classification Link Type with the Asset Object selected as the link target"
+              },
+              {
+                "id": "opt_c",
+                "texto": "Configure the Alternate Classification as the valid Source and the corresponding Asset as the valid Target"
+              },
+              {
+                "id": "opt_d",
+                "texto": "Enable dimension dependency on the Asset root node and link the Classification attributes directly to the image file"
+              }
+            ],
+            "respuesta_correcta": "opt_c",
+            "explicacion": ""
+          },
+          {
+            "id": "240-p1796227711986",
+            "texto": "Can a single List of Values be shared across multiple attributes that use the lov validation base type in STEP, even when each attribute only requires a subset of those values?",
+            "tipo": "opcion_multiple",
+            "imagen": null,
+            "opciones": [
+              {
+                "id": "opt_a",
+                "texto": "No: each attribute with a LOV validation base type must be linked to its own dedicated LOV object"
+              },
+              {
+                "id": "opt_b",
+                "texto": "Yes: a single LOV can be assigned to multiple attributes, and Business conditions (such as LOV cross-validation) or filters can be used to restrict which values are valid for each attribute"
+              },
+              {
+                "id": "opt_c",
+                "texto": "Yes, but only if the lov is configured as non-revisable and has fewer than 100 values"
+              },
+              {
+                "id": "opt_d",
+                "texto": "No, sharing an LOV across multiple attributes automatically merges their values into a single Calculated Attribute"
+              }
+            ],
+            "respuesta_correcta": "opt_b",
+            "explicacion": ""
+          },
+          {
+            "id": "240-p1796227733289",
+            "texto": "Can display sequence values to be applied to Attribute Groups in the Step to control the order in which attribute groups are displayed?",
+            "tipo": "opcion_multiple",
+            "imagen": null,
+            "opciones": [
+              {
+                "id": "opt_a",
+                "texto": "True"
+              },
+              {
+                "id": "opt_b",
+                "texto": "False"
+              }
+            ],
+            "respuesta_correcta": "opt_a",
+            "explicacion": ""
+          },
+          {
+            "id": "240-p1796227777219",
+            "texto": "What are the required steps to model a Product Bundle in STEP?",
+            "tipo": "opcion_multiple",
+            "imagen": null,
+            "opciones": [
+              {
+                "id": "opt_a",
+                "texto": "Configure a Calculated Attribute on a Standard Sales Item to automatically merge the SKUs of all bundled products without creating new object"
+              },
+              {
+                "id": "opt_b",
+                "texto": "Create an Alternate Classification node for the bundle and assign the component products using a Product to Classification Link Type"
+              },
+              {
+                "id": "opt_c",
+                "texto": "Create a new Asset Object Type for the bundle and lin the component products using an Image & Document Reference Type"
+              },
+              {
+                "id": "opt_d",
+                "texto": "Create a new Product Object Type for the bundle and configure a Product-to-Product Reference Type to link the bundle to its component products"
+              }
+            ],
+            "respuesta_correcta": "opt_d",
+            "explicacion": ""
           }
         ]
       },
       "241": {
-        id: "241",
-        nombre: "Data Management 241",
-        version: "1.0.0",
-        instrucciones: "In this course, you will learn how to work with different import and export processes across various types of data sources.",
-        datos_generales: {
-          tiempo_minutos: 60,
-          total_preguntas: 31,
-          minimo_aprobar: 80,
-          temas: ["Capture data", "Maintain data", "Distribute Data"]
+        "id": "241",
+        "nombre": "Data Management 241",
+        "version": "1.0.0",
+        "instrucciones": "In this course, you will learn how to work with different import and export processes across various types of data sources.",
+        "datos_generales": {
+          "tiempo_minutos": 60,
+          "total_preguntas": 31,
+          "minimo_aprobar": 80,
+          "temas": [
+            "Capture data",
+            "Maintain data",
+            "Distribute Data"
+          ]
         },
-        preguntas: [
+        "preguntas": [
           {
             "id": "241-p1",
             "texto": "¿Cuál es el propósito principal de la capa de Solution Fundamentals en la arquitectura corporativa?",
             "tipo": "opcion_multiple",
             "imagen": null,
             "opciones": [
-              { "id": "opt_a", "texto": "Establecer los estándares de diseño, seguridad y componentes base compartidos." },
-              { "id": "opt_b", "texto": "Gestionar exclusivamente las consultas SQL sin validaciones." },
-              { "id": "opt_c", "texto": "Reemplazar los motores de base de datos relacionales." },
-              { "id": "opt_d", "texto": "Eliminar la necesidad de autenticación de usuarios." }
+              {
+                "id": "opt_a",
+                "texto": "Establecer los estándares de diseño, seguridad y componentes base compartidos."
+              },
+              {
+                "id": "opt_b",
+                "texto": "Gestionar exclusivamente las consultas SQL sin validaciones."
+              },
+              {
+                "id": "opt_c",
+                "texto": "Reemplazar los motores de base de datos relacionales."
+              },
+              {
+                "id": "opt_d",
+                "texto": "Eliminar la necesidad de autenticación de usuarios."
+              }
             ],
             "respuesta_correcta": "opt_a",
             "explicacion": "Solution Fundamentals 101 sienta las bases transversales de arquitectura, seguridad y gobernanza aplicadas en todas las implementaciones."
@@ -3089,10 +3814,22 @@
             "tipo": "opcion_multiple",
             "imagen": null,
             "opciones": [
-              { "id": "opt_a", "texto": "Despliegue directo en caliente sobre producción." },
-              { "id": "opt_b", "texto": "Separación estricta de entornos (Desarrollo, Pruebas y Producción)." },
-              { "id": "opt_c", "texto": "Eliminación de la fase de homologación y QA." },
-              { "id": "opt_d", "texto": "Compartir la misma base de datos en todos los niveles." }
+              {
+                "id": "opt_a",
+                "texto": "Despliegue directo en caliente sobre producción."
+              },
+              {
+                "id": "opt_b",
+                "texto": "Separación estricta de entornos (Desarrollo, Pruebas y Producción)."
+              },
+              {
+                "id": "opt_c",
+                "texto": "Eliminación de la fase de homologación y QA."
+              },
+              {
+                "id": "opt_d",
+                "texto": "Compartir la misma base de datos en todos los niveles."
+              }
             ],
             "respuesta_correcta": "opt_b",
             "explicacion": "La segregación de ambientes permite aislar riesgos y probar exhaustivamente antes del pase a producción."
@@ -3100,27 +3837,43 @@
         ]
       },
       "242": {
-        id: "242",
-        nombre: "Workflows and Web UI 242",
-        version: "1.0.0",
-        instrucciones: "In this course, you will get the knowledge and skills to build functional workflows and web user interfaces in STEP to meet the customer’s business requirements",
-        datos_generales: {
-          tiempo_minutos: 60,
-          total_preguntas: 31,
-          minimo_aprobar: 80,
-          temas: ["AWorkflows", "WebUI", "Business Rules"]
+        "id": "242",
+        "nombre": "Workflows and Web UI 242",
+        "version": "1.0.0",
+        "instrucciones": "In this course, you will get the knowledge and skills to build functional workflows and web user interfaces in STEP to meet the customer’s business requirements",
+        "datos_generales": {
+          "tiempo_minutos": 60,
+          "total_preguntas": 31,
+          "minimo_aprobar": 80,
+          "temas": [
+            "AWorkflows",
+            "WebUI",
+            "Business Rules"
+          ]
         },
-        preguntas: [
+        "preguntas": [
           {
             "id": "242-p1",
             "texto": "¿Cuál es el propósito principal de la capa de Solution Fundamentals en la arquitectura corporativa?",
             "tipo": "opcion_multiple",
             "imagen": null,
             "opciones": [
-              { "id": "opt_a", "texto": "Establecer los estándares de diseño, seguridad y componentes base compartidos." },
-              { "id": "opt_b", "texto": "Gestionar exclusivamente las consultas SQL sin validaciones." },
-              { "id": "opt_c", "texto": "Reemplazar los motores de base de datos relacionales." },
-              { "id": "opt_d", "texto": "Eliminar la necesidad de autenticación de usuarios." }
+              {
+                "id": "opt_a",
+                "texto": "Establecer los estándares de diseño, seguridad y componentes base compartidos."
+              },
+              {
+                "id": "opt_b",
+                "texto": "Gestionar exclusivamente las consultas SQL sin validaciones."
+              },
+              {
+                "id": "opt_c",
+                "texto": "Reemplazar los motores de base de datos relacionales."
+              },
+              {
+                "id": "opt_d",
+                "texto": "Eliminar la necesidad de autenticación de usuarios."
+              }
             ],
             "respuesta_correcta": "opt_a",
             "explicacion": "Solution Fundamentals 101 sienta las bases transversales de arquitectura, seguridad y gobernanza aplicadas en todas las implementaciones."
@@ -3131,10 +3884,22 @@
             "tipo": "opcion_multiple",
             "imagen": null,
             "opciones": [
-              { "id": "opt_a", "texto": "Despliegue directo en caliente sobre producción." },
-              { "id": "opt_b", "texto": "Separación estricta de entornos (Desarrollo, Pruebas y Producción)." },
-              { "id": "opt_c", "texto": "Eliminación de la fase de homologación y QA." },
-              { "id": "opt_d", "texto": "Compartir la misma base de datos en todos los niveles." }
+              {
+                "id": "opt_a",
+                "texto": "Despliegue directo en caliente sobre producción."
+              },
+              {
+                "id": "opt_b",
+                "texto": "Separación estricta de entornos (Desarrollo, Pruebas y Producción)."
+              },
+              {
+                "id": "opt_c",
+                "texto": "Eliminación de la fase de homologación y QA."
+              },
+              {
+                "id": "opt_d",
+                "texto": "Compartir la misma base de datos en todos los niveles."
+              }
             ],
             "respuesta_correcta": "opt_b",
             "explicacion": "La segregación de ambientes permite aislar riesgos y probar exhaustivamente antes del pase a producción."
